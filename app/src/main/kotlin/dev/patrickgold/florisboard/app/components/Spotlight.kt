@@ -24,7 +24,6 @@ import androidx.compose.foundation.selection.toggleable
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -40,6 +39,7 @@ import dev.patrickgold.jetpref.datastore.model.PreferenceData
 import dev.patrickgold.jetpref.datastore.model.collectAsState
 import dev.patrickgold.jetpref.datastore.ui.LocalIsPrefEnabled
 import kotlinx.coroutines.launch
+import org.florisboard.lib.compose.M3ESwitch
 
 // TODO naming is made up, does this thing have an official name??
 //  spotlight sounds fancy though...
@@ -100,7 +100,7 @@ fun SpotlightSwitchPreference(
                 overflow = TextOverflow.Ellipsis,
                 style = MaterialTheme.typography.bodyLarge,
             )
-            Switch(
+            M3ESwitch(
                 modifier = Modifier.size(LocalViewConfiguration.current.minimumTouchTargetSize),
                 checked = prefValue,
                 onCheckedChange = null,
