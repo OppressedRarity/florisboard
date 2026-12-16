@@ -50,7 +50,6 @@ import androidx.compose.material3.ListItemShapes
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SegmentedListItem
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
@@ -110,6 +109,7 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import org.florisboard.lib.compose.FlorisIconButton
 import org.florisboard.lib.compose.florisVerticalScroll
+import org.florisboard.lib.compose.M3ESwitch
 import org.florisboard.lib.compose.rippleClickable
 import org.florisboard.lib.compose.stringRes
 import org.florisboard.lib.snygg.SnyggAnnotationRule
@@ -750,7 +750,7 @@ private fun ComponentMetaEditorDialog(
                     .toggleable(isNightTheme) { isNightTheme = it },
                 text = stringRes(R.string.settings__theme_editor__component_meta_is_night_theme),
                 trailing = {
-                    Switch(checked = isNightTheme, onCheckedChange = null)
+                    M3ESwitch(checked = isNightTheme, onCheckedChange = null)
                 },
                 colors = ListItemDefaults.colors(containerColor = AlertDialogDefaults.containerColor)
             )
