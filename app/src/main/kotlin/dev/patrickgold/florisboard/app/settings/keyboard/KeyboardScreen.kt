@@ -26,7 +26,6 @@ import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.ListItemShapes
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -68,6 +67,7 @@ import dev.patrickgold.jetpref.datastore.ui.SwitchPreference
 import dev.patrickgold.jetpref.material.ui.JetPrefAlertDialog
 import dev.patrickgold.jetpref.material.ui.JetPrefAlertDialogDefaults
 import kotlinx.coroutines.launch
+import org.florisboard.lib.compose.M3ESwitch
 import org.florisboard.lib.compose.stringRes
 import kotlin.math.round
 import kotlin.math.roundToInt
@@ -327,7 +327,7 @@ private fun TimeoutPreference(
                         modifier = Modifier.weight(1f),
                         text = stringRes(R.string.pref__keyboard__timeout_pref_use_system_switch),
                     )
-                    Switch(
+                    M3ESwitch(
                         checked = newUseSystem,
                         onCheckedChange = null,
                     )
