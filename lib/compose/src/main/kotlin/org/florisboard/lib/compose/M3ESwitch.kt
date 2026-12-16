@@ -31,7 +31,7 @@ import androidx.compose.foundation.layout.size
 @Composable
 fun M3ESwitch(
     checked: Boolean,
-    onCheckedChange: (Boolean) -> Unit,
+    onCheckedChange: ((Boolean) -> Unit)?,
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
 ) {
